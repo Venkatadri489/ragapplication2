@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# virtualenv
+.venv/
+
+# data and generated
+vector_db/
+data/resumes/
+
+# environment
+.env
+
+# IDE
+.vscode/
